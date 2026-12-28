@@ -1,0 +1,27 @@
+# Allowlist: ignore every file, then name what git may take.
+*
+!*/
+
+# code and notebooks
+!*.py
+!*.ipynb
+
+# what the repository needs beside them
+!/.gitignore
+!/LICENSE
+!/requirements.txt
+!README.md
+!pytest.ini
+!run_all.sh
+
+# folders never taken, whatever they hold (these lines must stay last)
+results/
+figures/
+sscl_env/
+env/
+venv/
+.venv/
+site-packages/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
